@@ -1,0 +1,20 @@
+{
+  "name": "codesigs",
+  "package": "codesigs",
+  "version": "1.0.0",
+  "title": "مكتبة codesigs للغة APL",
+  "description": "مكتبة codesigs للغة APL. كلمات عربية للغة APL تلف حزمة codesigs.",
+  "entry": "codesigs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "codesigs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "codesigs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-codesigs"
+}
