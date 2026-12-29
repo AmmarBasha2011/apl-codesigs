@@ -1,3 +1,5 @@
+Last updated: 2026-12-23
+
 # مكتبة codesigs للغة APL
 
 مكتبة codesigs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `codesigs`.
